@@ -1,0 +1,61 @@
+Experiment 20: Debugging a College Website using Browser Developer Tools
+Aim:- To identify and correct errors (misaligned elements, broken links, HTML and CSS errors) in a college webpage using browser developer tools and validate the corrected code.
+Concepts Used:- DevTools Elements/Console/Network, HTML and CSS validation
+Procedure:-
+1. Open the page in Chrome and press F12. The Console tab shows 404 errors for the broken link and missing resources.
+2. Use the Elements tab to inspect the box: the Styles pane shows the invalid declarations (colour, missing semicolon) struck through.
+3. Fix the errors: closing tag </h1>, missing </div>, property name colour -> color, missing ';' in width, wrong link abou.html -> about.html, missing alt attribute.
+4. Validate the corrected file with the W3C validator (https://validator.w3.org) and the CSS validator; both should report no errors.
+Code:-
+buggy.html - with errors
+<html>
+<head><title>College</title>
+<style>
+  .box {
+    colour:red;
+    width:200px height:100px;
+  }
+</style></head>
+<body>
+<h1>Welcome<h1>
+<div class="box">Notice Board
+<a href="abou.html">About Us</a>
+<img src="logo.png">
+</body>
+</html>
+fixed.html - corrected
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  .box {
+    color:#6a5d7b;
+    background:#d6e8fa;
+    width:260px;
+    height:120px;
+    padding:12px;
+    border-radius:12px;
+  }
+</style>
+</head>
+<body>
+<h1>Welcome</h1>
+<div class="box">Notice Board<br>
+<a href="about.html">About Us</a>
+<img src="logo.png" alt="College logo" width="60">
+</div>
+</body>
+</html>
