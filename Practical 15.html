@@ -1,0 +1,59 @@
+Experiment 15: Responsive News Portal using Viewport, Relative Units and Media Queries
+Aim:- To create a responsive webpage that works across mobile phones, tablets and desktops using the viewport meta tag, relative units and breakpoints.
+Concepts Used:- Viewport meta tag, relative units (em, %, fr), media queries, breakpoints, CSS grid
+Code:-
+news.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Portal</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  .grid {
+    display:grid;
+    grid-template-columns:1fr;
+    gap:1em;
+  }
+  article {
+    padding:1em;
+    border-radius:1em;
+    background:#d6e8fa;
+  }
+  article:nth-child(2) {
+    background:#d4f0e2;
+  }
+  article:nth-child(3) {
+    background:#fadadd;
+  }
+  @media (min-width:600px) {
+    .grid {
+      grid-template-columns:1fr 1fr;
+    }
+  }
+  @media (min-width:992px) {
+    .grid {
+      grid-template-columns:repeat(3,1fr);
+    }
+  }
+</style>
+</head>
+<body>
+<h1>Campus News</h1>
+<div class="grid">
+ <article><h3>Fest Announced</h3><p>Tech fest dates released.</p></article>
+ <article><h3>Results Out</h3><p>CAT 1 results are live.</p></article>
+ <article><h3>Sports Day</h3><p>Registrations are open.</p></article>
+</div>
+</body>
+</html>
