@@ -1,0 +1,68 @@
+Experiment 6: Student Registration Form using HTML5
+Aim:- To create an HTML5 form with text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.
+Concepts Used:- form, input types, radio, checkbox, select, textarea, submit/reset
+Code:-
+register.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  form {
+    background:#fff;
+    padding:20px;
+    border-radius:14px;
+    max-width:420px;
+    border:2px solid #e6dcf7;
+  }
+  input[type=text],input[type=password],select,textarea {
+    background:#fdf3f6;
+    border:1px solid #d9c9ee;
+    border-radius:6px;
+    padding:4px;
+  }
+  input[type=submit] {
+    background:#d4f0e2;
+    border:0;
+    padding:6px 14px;
+    border-radius:8px;
+  }
+  input[type=reset] {
+    background:#fadadd;
+    border:0;
+    padding:6px 14px;
+    border-radius:8px;
+  }
+</style>
+</head>
+<body>
+<h1>Student Registration</h1>
+<form action="#" method="post">
+ <label>Name: <input type="text" name="name"></label><br><br>
+ <label>Password: <input type="password" name="pass"></label><br><br>
+ Gender:
+ <input type="radio" name="g" value="F"> Female
+ <input type="radio" name="g" value="M"> Male<br><br>
+ Hobbies:
+ <input type="checkbox"> Reading
+ <input type="checkbox"> Music
+ <input type="checkbox"> Coding<br><br>
+ <label>Course:
+  <select name="course"><option>B.E. CSE</option><option>B.E. ECE</option><option>BCA</option></select></label><br><br>
+ <label>Address:<br><textarea rows="3" cols="30"></textarea></label><br><br>
+ <input type="submit" value="Register"> <input type="reset" value="Clear">
+</form>
+</body>
+</html>

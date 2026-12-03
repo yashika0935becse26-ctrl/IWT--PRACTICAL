@@ -1,0 +1,35 @@
+Aim: To understand client–server architecture and observe HTTP requests and responses using browser developer tools.
+
+Client–Server Architecture and HTTP Requests/Responses
+1. Client–Server Architecture
+Client–Server Architecture is a network model in which a client requests services or resources from a server, and the server processes the request and sends a response.
+Diagram:
+Client (Web Browser)
+Sends HTTP request
+Internet / Network
+Web Server
+Processes request and sends response
+Components:
+•	Client: Browser that sends requests.
+•	Server: Computer that receives requests and returns resources.
+•	Frontend: User interface built using HTML, CSS and JavaScript.
+•	Backend: Server-side logic that processes requests.
+•	Database: Stores information when required.
+2. HTTP Requests and Responses
+•	HTTP request: A message sent by the browser to a server to access or modify a resource.
+•	HTTP response: A message returned by the server containing a status code, headers and sometimes a response body.
+Common HTTP methods include GET (retrieve data), POST (submit data), PUT (update data) and DELETE (remove data).
+Common status codes include 200 OK, 404 Not Found and 500 Internal Server Error.
+3. Observe Requests and Responses using Browser Developer Tools
+ 
+developer.chrome.com
+Steps:
+1.	Open a website in Chrome.
+2.	Press F12 or Ctrl + Shift + I to open Developer Tools.
+3.	Select the Network tab.
+4.	Reload the webpage using Ctrl + R.
+5.	Click any request in the list.
+6.	Open Headers to observe the request URL, HTTP method, status code and request/response headers.
+7.	Open Payload (if available) to inspect submitted data, and Response or Preview to view the server's returned content.
+4. Result / Conclusion
+Browser Developer Tools help us observe communication between the client and server. The Network tab displays HTTP requests, server responses, status codes, headers and transferred data, helping us understand and debug web applications.

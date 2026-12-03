@@ -1,0 +1,72 @@
+Experiment 4: Course Information Webpage using Lists, Tables and Navigation Links
+Aim:- To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks and navigation links.
+Concepts Used:- Ordered list, unordered list, nested list, table, rowspan, anchor links
+Code:-
+course.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Information</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  nav {
+    background:#d6e8fa;
+    padding:8px 16px;
+    border-radius:10px;
+  }
+  ul {
+    list-style:square;
+  }
+  table {
+    border-collapse:collapse;
+    background:#fff;
+  }
+  th {
+    background:#e6dcf7;
+  }
+  td,th {
+    padding:8px 14px;
+    border-color:#d9c9ee !important;
+  }
+  tr:nth-child(odd) td {
+    background:#fdf3f6;
+  }
+  caption {
+    color:#7a5c8a;
+    font-weight:bold;
+    padding:6px;
+  }
+</style>
+</head>
+<body>
+<nav><a href="#subjects">Subjects</a> | <a href="#timetable">Time Table</a></nav>
+<h1>First Semester Courses</h1>
+<h2 id="subjects">Subjects</h2>
+<ol>
+ <li>Fundamentals of Computer Science
+  <ul><li>Linux Commands</li><li>Git and GitHub</li></ul></li>
+ <li>Introduction to Web Technologies
+  <ul><li>HTML5</li><li>CSS3</li><li>Bootstrap</li></ul></li>
+</ol>
+<h2 id="timetable">Time Table</h2>
+<table border="1">
+ <caption>Weekly Schedule</caption>
+ <tr><th>Day</th><th>Subject</th><th>Time</th></tr>
+ <tr><td>Monday</td><td>FCS</td><td>9:00 AM</td></tr>
+ <tr><td>Tuesday</td><td>IWT</td><td>11:00 AM</td></tr>
+ <tr><td rowspan="2">Wednesday</td><td>FCS Lab</td><td>9:00 AM</td></tr>
+ <tr><td>IWT Lab</td><td>1:00 PM</td></tr>
+</table>
+</body>
+</html>
