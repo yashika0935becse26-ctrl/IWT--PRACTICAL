@@ -1,0 +1,72 @@
+Experiment 17: CSS Transforms, Transitions and Keyframe Animations
+Aim:- To develop a website by applying CSS transforms, transitions and keyframe animations to images, buttons, cards and other interface elements.
+Concepts Used:- transform (scale, rotate, translate), transition, @keyframes, animation
+Code:-
+animation.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animations</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  .row {
+    display:flex;
+    gap:24px;
+    padding:30px;
+  }
+  .box {
+    width:130px;
+    height:130px;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    justify-content:center;
+    transition:transform .4s,background .4s;
+  }
+  .b1 {
+    background:#fadadd;
+  }
+  .b1:hover {
+    transform:scale(1.2);
+  }
+  .b2 {
+    background:#d6e8fa;
+  }
+  .b2:hover {
+    transform:rotate(15deg);
+  }
+  .b3 {
+    background:#d4f0e2;
+    animation:bounce 1.2s infinite;
+  }
+  @keyframes bounce {
+    0%,100% {
+      transform:translateY(0);
+    }
+    50% {
+      transform:translateY(-25px);
+    }
+  }
+</style>
+</head>
+<body>
+<h1>Animation Demo</h1>
+<div class="row">
+ <div class="box b1">Hover: Scale</div>
+ <div class="box b2">Hover: Rotate</div>
+ <div class="box b3">Bouncing</div>
+</div>
+</body>
+</html>
