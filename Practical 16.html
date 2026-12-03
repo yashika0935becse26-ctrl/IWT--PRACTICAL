@@ -1,0 +1,62 @@
+Experiment 16: Pseudo-classes and Pseudo-elements (::before and ::after)
+Aim:- To develop a webpage using pseudo-classes and the ::before and ::after pseudo-elements to insert decorative content without modifying HTML.
+Concepts Used:- :hover, :first-child, :nth-child(), ::before, ::after, content property
+Code:-
+pseudo.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  .list li:first-child {
+    color:#d98ba0;
+    font-weight:bold;
+  }
+  .list li:nth-child(even) {
+    background:#e6dcf7;
+  }
+  .list li:hover {
+    background:#fff6c9;
+  }
+  .btn {
+    display:inline-block;
+    padding:8px 16px;
+    background:#d4f0e2;
+    border-radius:8px;
+    text-decoration:none;
+    color:#4a4458;
+  }
+  .btn:hover {
+    background:#fadadd;
+  }
+  .quote::before {
+    content:"\201C ";
+    color:#d98ba0;
+    font-size:1.6em;
+  }
+  .quote::after {
+    content:" \201D";
+    color:#d98ba0;
+    font-size:1.6em;
+  }
+</style>
+</head>
+<body>
+<h1>Pseudo Demo</h1>
+<ul class="list"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>Deployment</li></ul>
+<a class="btn" href="#">Hover over me</a>
+<p class="quote">Learning never exhausts the mind.</p>
+</body>
+</html>
