@@ -1,0 +1,62 @@
+Experiment 12: Student Profile Page: Element, Class, ID and Combined Selectors
+Aim:- To create a student profile webpage demonstrating element, class, ID, attribute and combined selectors along with specificity and inheritance.
+Concepts Used:- Element, class, ID, attribute and descendant selectors; specificity; inheritance
+Code:-
+selectors.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selectors</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  /* element selector */
+   p {
+    font-size:18px;
+  }
+  /* class selector */
+   .info {
+    color:#6a5d7b;
+  }
+  /* id selector */
+   #name {
+    color:#d98ba0;
+  }
+  /* combined selector */
+   .profile .highlight {
+    background:#fff6c9;
+    padding:4px 8px;
+  }
+  /* attribute selector */
+   a[target="_blank"] {
+    color:#6a8fc7;
+  }
+  /* inheritance: font-family inherited from body */
+   .profile {
+    background:#fff;
+    padding:20px;
+    border-radius:14px;
+    border:2px solid #e6dcf7;
+    max-width:420px;
+  }
+</style>
+</head>
+<body>
+<div class="profile">
+ <h1 id="name">Jiya Budania</h1>
+ <p class="info">Branch: Computer Science &amp; Engineering</p>
+ <p class="info highlight">Semester: 1st</p>
+ <a href="https://www.chitkara.edu.in" target="_blank">University Website</a>
+</div>
+</body>
+</html>
