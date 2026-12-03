@@ -1,0 +1,16 @@
+Experiment 22: Deploying a Static Website on GitHub Pages
+Aim:- To deploy a tested and optimised static website on GitHub Pages by creating and configuring the repository and uploading the website files.
+Concepts Used:- Git, GitHub repository, GitHub Pages, remote, push
+Procedure:-
+1. Create a GitHub account and click New repository. Name it (for example my-website) and keep it Public.
+2. Keep index.html, CSS and images in one folder and run the commands given below inside that folder.
+3. On GitHub open Settings > Pages. Under Build and deployment choose Source: Deploy from a branch, Branch: main, Folder: / (root) and click Save.
+4. Wait a minute and open https://<username>.github.io/<repository>/ to see the live website.
+Code:-
+deploy_commands.sh
+git init
+git add .
+git commit -m "Initial commit: static website"
+git branch -M main
+git remote add origin https://github.com/<username>/<repository>.git
+git push -u origin main
