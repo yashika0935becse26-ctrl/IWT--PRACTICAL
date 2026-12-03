@@ -1,0 +1,31 @@
+Experiment 11: Inline, Internal and External CSS
+Aim:- To create a webpage and style it using inline, internal and external CSS demonstrating selectors, colours, units, typography and basic text styling.
+Concepts Used:- Inline, internal, external CSS, selectors (element, class, id), units (px, em), colours, typography
+Code:-
+style_demo.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Types</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body {
+    background:#fdf3f6;
+    font-family:Georgia,serif;
+    margin:20px;
+  }
+  p {
+    font-size:18px;
+    color:#6a5d7b;
+  }
+</style>
+</head>
+<body>
+<h1 style="color:#d98ba0;">Inline CSS Heading</h1>
+<p>This paragraph is styled by an <b>internal</b> style sheet.</p>
+<p class="note">This paragraph is styled by the <b>external</b> file style.css.</p>
+<p id="big">Typography: font-size, letter-spacing and text-transform.</p>
+</body>
+</html>
