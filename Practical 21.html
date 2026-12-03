@@ -1,0 +1,44 @@
+Experiment 21: Cross-browser Testing and Performance Optimisation
+Aim:- To test a responsive college event webpage on different browsers and screen sizes, identify compatibility issues and optimise its images, CSS and media resources.
+Concepts Used:- Cross-browser testing, device toolbar, Lighthouse, image/CSS optimisation, lazy loading
+Procedure:-
+1. Open the page in Chrome, Firefox and Edge and compare the layout; note any differences.
+2. Use DevTools Device Toolbar (Ctrl+Shift+M) to test mobile, tablet and desktop widths.
+3. Run Lighthouse (DevTools > Lighthouse) and note the Performance score.
+4. Optimise: compress images (WebP/JPG), set width and height, add loading="lazy", minify CSS and remove unused rules.
+5. Run Lighthouse again and compare the scores before and after optimisation.
+Code:-
+optimized.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Page</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  img {
+    max-width:100%;
+    height:auto;
+    border-radius:12px;
+  }
+  h1 {
+    margin-top:0;
+  }
+</style>
+</head>
+<body>
+<h1>College Event</h1>
+<img src="banner.png" alt="Event banner" width="600" height="200" loading="lazy">
+<p>Images use width/height and lazy loading; CSS is minified and loaded once.</p>
+</body>
+</html>
