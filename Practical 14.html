@@ -1,0 +1,58 @@
+Experiment 14: Responsive Food Menu using CSS Flexbox
+Aim:- To develop a responsive food menu/product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+Concepts Used:- display:flex, flex-wrap, justify-content, gap, flex shorthand
+Code:-
+flexmenu.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  .menu {
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px;
+    justify-content:space-between;
+  }
+  .item {
+    flex:1 1 180px;
+    padding:16px;
+    border-radius:14px;
+    text-align:center;
+  }
+  .a {
+    background:#fadadd;
+  }
+  .b {
+    background:#d4f0e2;
+  }
+  .c {
+    background:#d6e8fa;
+  }
+  .d {
+    background:#fff6c9;
+  }
+</style>
+</head>
+<body>
+<h1>Campus Cafe Menu</h1>
+<div class="menu">
+ <div class="item a"><h3>Sandwich</h3><p>&#8377; 60</p></div>
+ <div class="item b"><h3>Pasta</h3><p>&#8377; 90</p></div>
+ <div class="item c"><h3>Cold Coffee</h3><p>&#8377; 70</p></div>
+ <div class="item d"><h3>Brownie</h3><p>&#8377; 50</p></div>
+</div>
+</body>
+</html>
