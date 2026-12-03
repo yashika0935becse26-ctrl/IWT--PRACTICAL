@@ -1,0 +1,12 @@
+style.css
+.note {
+  background:#d6e8fa;
+  padding:10px;
+  border-left:6px solid #a9c8ee;
+}
+#big {
+  font-size:1.4em;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#8a6fb0;
+}
