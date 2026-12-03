@@ -1,0 +1,58 @@
+Experiment 13: Product/Service Card using the CSS Box Model
+Aim:- To design a product/service card layout using margins, padding, borders, backgrounds, width, height and the CSS box-sizing property.
+Concepts Used:- Box model (content, padding, border, margin), width/height, box-sizing, background
+Code:-
+card.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Card</title>
+<style>
+  body {
+    font-family:Georgia,serif;
+    background:#fdf3f6;
+    color:#4a4458;
+    margin:0;
+    padding:24px;
+  }
+  h1,h2,h3 {
+    color:#7a5c8a;
+  }
+  * {
+    box-sizing:border-box;
+  }
+  .card {
+    width:280px;
+    margin:20px auto;
+    padding:16px;
+    border:3px solid #d6e8fa;
+    border-radius:16px;
+    background:#fff;
+    text-align:center;
+  }
+  .img {
+    height:120px;
+    background:#e6dcf7;
+    border-radius:10px;
+    line-height:120px;
+    color:#7a5c8a;
+  }
+  .price {
+    background:#d4f0e2;
+    padding:6px;
+    border-radius:8px;
+    font-weight:bold;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+ <div class="img">Product Image</div>
+ <h2>Study Planner</h2>
+ <p>A handy planner for first-year students.</p>
+ <p class="price">&#8377; 299</p>
+</div>
+</body>
+</html>
